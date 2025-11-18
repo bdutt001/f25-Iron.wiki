@@ -1,3 +1,4 @@
+**Authors:** Ben Dutton
 ### Profile Picture
 Your profile picture can be uploaded or taken from the top of the page.
 ### Interest Tags
