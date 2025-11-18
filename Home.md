@@ -2,7 +2,8 @@ Welcome to the Team Iron wiki!
 
 ### Table of Contents
 - [Home](https://github.com/bdutt001/f25-Iron/wiki/Home)
-- [Creating an Account](https://github.com/bdutt001/f25-Iron/wiki/Creating-an-Account)
+- Interfaces
+  - [Creating an Account](https://github.com/bdutt001/f25-Iron/wiki/Creating-an-Account)
   - [Logging In](https://github.com/bdutt001/f25-Iron/wiki/Logging-In)
   - [Editing Your Profile](https://github.com/bdutt001/f25-Iron/wiki/Editing-Your-Profile)
   - [Finding People Nearby](https://github.com/bdutt001/f25-Iron/wiki/Finding-People-Nearby)
