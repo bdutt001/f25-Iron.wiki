@@ -1,3 +1,4 @@
+**Authors:** Ben Dutton
 On mobile, 
 - pinch to zoom in/out.
 
