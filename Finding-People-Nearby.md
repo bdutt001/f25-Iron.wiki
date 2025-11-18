@@ -1,3 +1,4 @@
+**Authors:** Ben Dutton
 ### Navigating the List
 Scroll down to see more users. 
 
