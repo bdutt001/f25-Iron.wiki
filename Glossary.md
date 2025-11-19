@@ -1,4 +1,2 @@
-**Authors:**
+**Authors: Geelani Haynes**
 ### Glossary
-- 
-- 
