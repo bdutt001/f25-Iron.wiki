@@ -1,5 +1,7 @@
 # Table of Contents
 
+**Authors: Geelani
+
 ## Home
 - [Creating An Account](url)
 - [Logging In](url)
