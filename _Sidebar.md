@@ -1,11 +1,11 @@
 # Table of Contents
 
-#Home
+## Home
 
-#Processes
+## Processes
 
-#Tasks
+## Tasks
 
-#Glossary
+## Glossary
 
-#References
+## References
