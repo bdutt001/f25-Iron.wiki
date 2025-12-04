@@ -1,6 +1,6 @@
 # Table of Contents
 
-**Authors: Geelani
+**Authors: Geelani**
 
 ## Home
 - [Creating An Account](url)
