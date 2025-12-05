@@ -3,6 +3,7 @@
 **Authors: Geelani**
 
 ## Home
+- [Home](https://github.com/bdutt001/f25-Iron/wiki)
 - [Creating An Account](https://github.com/bdutt001/f25-Iron/wiki/Creating-an-Account)
 - [Logging In](https://github.com/bdutt001/f25-Iron/wiki/Logging-In)
 - [Editing Your Profile](https://github.com/bdutt001/f25-Iron/wiki/Editing-Your-Profile)
