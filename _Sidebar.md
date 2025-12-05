@@ -17,6 +17,7 @@
 - [Editing Your Profile](https://github.com/bdutt001/f25-Iron/wiki/Editing-Your-Profile)
 - [Messaging Another User](https://github.com/bdutt001/f25-Iron/wiki/Messaging-Another-User)
 - [Reporting Another User](https://github.com/bdutt001/f25-Iron/wiki/Reporting-Another-User)
+- [Report a User (From Messages Tab)](https://github.com/bdutt001/f25-Iron/wiki/Reporting-a-User-From-the-Messages-Tab)
 - [Report a User (From Nearby Page)](https://github.com/bdutt001/f25-Iron/wiki/Report-A-User-(From-the-Nearby-Page))
 - [Block a User (From the Nearby Page)](https://github.com/bdutt001/f25-Iron/wiki/Block-a-User-(From-the-Nearby-Page))
 - [Unblock a User](https://github.com/bdutt001/f25-Iron/wiki/Unblock-a-User)
