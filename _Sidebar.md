@@ -19,7 +19,7 @@
 - [Reporting Another User](https://github.com/bdutt001/f25-Iron/wiki/Reporting-Another-User)
 - [Report a User (From Messages Tab)](https://github.com/bdutt001/f25-Iron/wiki/Reporting-a-User-From-the-Messages-Tab)
 - [Report a User (From Nearby Page)](https://github.com/bdutt001/f25-Iron/wiki/Report-A-User-(From-the-Nearby-Page))
-- [Report a User (From the Map)] (https://github.com/bdutt001/f25-Iron/wiki/Reporting-Another-User-(From-the-Map))
+- [Report a User (From the Map)](https://github.com/bdutt001/f25-Iron/wiki/Reporting-Another-User-(From-the-Map))
 - [Block a User (From the Nearby Page)](https://github.com/bdutt001/f25-Iron/wiki/Block-a-User-(From-the-Nearby-Page))
 - [Unblock a User](https://github.com/bdutt001/f25-Iron/wiki/Unblock-a-User)
 
