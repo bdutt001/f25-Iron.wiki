@@ -13,6 +13,7 @@
 
 ## Processes
 - [Account Creation and Onboarding](https://github.com/bdutt001/f25-Iron/wiki/Account-Creation-and-Onboarding)
+- [Discover Who's Nearby](https://github.com/bdutt001/f25-Iron/wiki/Discover-Who's-Nearby)
 
 ## Tasks
 
