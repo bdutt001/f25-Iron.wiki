@@ -25,6 +25,7 @@ Welcome to the Team Iron wiki! This wiki serves as the official documentation fo
   - [Logging In](https://github.com/bdutt001/f25-Iron/wiki/Logging-In)
   - [Using the Map](https://github.com/bdutt001/f25-Iron/wiki/Using-the-Map)
   - [Editing Your Profile](https://github.com/bdutt001/f25-Iron/wiki/Editing-Your-Profile)
+  - [Changing Interest Tags](https://github.com/bdutt001/f25-Iron/wiki/Changing-Interest-Tags)
   - [Messaging Another User](https://github.com/bdutt001/f25-Iron/wiki/Messaging-Another-User)
   - [Reporting Another User](https://github.com/bdutt001/f25-Iron/wiki/Reporting-Another-User)
   - [Report a User (From Nearby Page)](https://github.com/bdutt001/f25-Iron/wiki/Report-A-User-(From-the-Nearby-Page))
