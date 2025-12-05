@@ -21,5 +21,6 @@
 - [Unblock a User](https://github.com/bdutt001/f25-Iron/wiki/Unblock-a-User)
 
 ## Glossary
+- [Glossary](https://github.com/bdutt001/f25-Iron/wiki/Glossary)
 
 ## References
