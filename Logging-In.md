@@ -1,4 +1,4 @@
-**Authors: Taran Moses**
+**Authors:** Taran Moses
 
 ## *Steps*
 1) Navigate to the login screen
