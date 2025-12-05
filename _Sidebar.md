@@ -6,7 +6,7 @@
 - [Creating An Account](https://github.com/bdutt001/f25-Iron/wiki/Creating-an-Account)
 - [Logging In](https://github.com/bdutt001/f25-Iron/wiki/Logging-In)
 - [Editing Your Profile](https://github.com/bdutt001/f25-Iron/wiki/Editing-Your-Profile)
-- [Finding People Nearby](url)
+- [Finding People Nearby](https://github.com/bdutt001/f25-Iron/wiki/Finding-People-Nearby)
 - [Using The Map](https://github.com/bdutt001/f25-Iron/wiki/Using-the-Map)
 - [Messaging Another User](https://github.com/bdutt001/f25-Iron/wiki/Messaging-Another-User)
 - [Reporting Another User](https://github.com/bdutt001/f25-Iron/wiki/Reporting-Another-User)
