@@ -1,4 +1,4 @@
-**Authors: Nicholas**
+**Authors: Nicholas Brewster**
 
 #Edit Interest Tags
 
