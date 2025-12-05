@@ -3,13 +3,13 @@
 **Authors: Geelani**
 
 ## Home
-- [Creating An Account](url)
-- [Logging In](url)
-- [Editing Your Profile](url)
+- [Creating An Account](https://github.com/bdutt001/f25-Iron/wiki/Creating-an-Account)
+- [Logging In](https://github.com/bdutt001/f25-Iron/wiki/Logging-In)
+- [Editing Your Profile](https://github.com/bdutt001/f25-Iron/wiki/Editing-Your-Profile)
 - [Finding People Nearby](url)
-- [Using The Map](url)
-- [Messaging Another User](url)
-- [Reporting Another User](url)
+- [Using The Map](https://github.com/bdutt001/f25-Iron/wiki/Using-the-Map)
+- [Messaging Another User](https://github.com/bdutt001/f25-Iron/wiki/Messaging-Another-User)
+- [Reporting Another User](https://github.com/bdutt001/f25-Iron/wiki/Reporting-Another-User)
 
 ## Processes
 - [Account Creation and Onboarding](https://github.com/bdutt001/f25-Iron/wiki/Account-Creation-and-Onboarding)
