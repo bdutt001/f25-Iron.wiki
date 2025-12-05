@@ -18,4 +18,5 @@ For a more detailed walkthrough on creating an account, visit [[ Account Creatio
 
 *(Don't worry. While we suggest adding a profile picture on account creation, it is optional. We recommend to upload one at your comfort and convenience.)*
 
+6) When finished entering the necessary information, click the **"Continue"** button.
 See [Logging In](https://github.com/bdutt001/f25-Iron/wiki/Logging-In) for next steps.
