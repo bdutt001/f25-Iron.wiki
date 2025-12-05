@@ -12,6 +12,9 @@ Welcome to the Team Iron wiki!
   - [Messaging Another User](https://github.com/bdutt001/f25-Iron/wiki/Messaging-Another-User)
   - [Reporting Another User](https://github.com/bdutt001/f25-Iron/wiki/Reporting-Another-User)
 - [Processes](https://github.com/bdutt001/f25-Iron/wiki/Processes)
+  - [Account Creation and Onboarding](https://github.com/bdutt001/f25-Iron/wiki/Account-Creation-and-Onboarding)
+  - [Discover Who's Nearby](https://github.com/bdutt001/f25-Iron/wiki/Discover-Who's-Nearby)
+
 - [Tasks](https://github.com/bdutt001/f25-Iron/wiki/Tasks)
 - [Glossary](https://github.com/bdutt001/f25-Iron/wiki/Glossary)
 - [References](https://github.com/bdutt001/f25-Iron/wiki/References)
