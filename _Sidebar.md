@@ -16,6 +16,7 @@
 - [Discover Who's Nearby](https://github.com/bdutt001/f25-Iron/wiki/Discover-Who's-Nearby)
 
 ## Tasks
+- [Report a User (From Nearby Page)](https://github.com/bdutt001/f25-Iron/wiki/Report-A-User-(From-the-Nearby-Page))
 
 ## Glossary
 
