@@ -1,3 +1,5 @@
+**Authors: Geelani**
+
 # Block a User
 
 ### 1. Click on the kebab icon on the user you would like to report.
