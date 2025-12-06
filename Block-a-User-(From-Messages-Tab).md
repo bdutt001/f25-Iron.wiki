@@ -52,7 +52,7 @@
 
 <!-- Insert screenshot of Messages tab with removed user -->
 <img width="300" height="auto" alt="message6" src="https://github.com/user-attachments/assets/b5e829c1-f1cf-4bd0-ad7c-7f3aa1b7f091" />
-<img width="1344" height="2992" alt="message7" src="https://github.com/user-attachments/assets/0daa2224-e812-4a60-9269-0a493edcfce8" />
+<img width="300" height="auto" alt="message7" src="https://github.com/user-attachments/assets/0daa2224-e812-4a60-9269-0a493edcfce8" />
 
 
 
