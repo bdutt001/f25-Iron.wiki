@@ -1,4 +1,4 @@
-**Authors: Nicholas Brewster**
+**Authors: Nicholas Brewster, Ahmer Shafiq**
 
 # Edit Interest Tags
 
