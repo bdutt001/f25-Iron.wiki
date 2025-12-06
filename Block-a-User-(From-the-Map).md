@@ -24,7 +24,9 @@
 > Tap a user’s profile pin to open their preview card.
 
 <!-- Insert screenshot of user tapped -->
-<img width="300" height="auto" alt="Map2" src="IMAGE_URL_HERE" />
+<img width="300" height="auto" alt="Map2" src="https://github.com/user-attachments/assets/5059671d-345c-4dec-9a47-f5d72206e98d" />
+<img width="300" height="auto" alt="Map3" src="https://github.com/user-attachments/assets/6be88f97-15e0-4bc5-b2ee-9bbdff98f7a0" />
+
 
 ---
 
@@ -32,7 +34,8 @@
 > Tap the **three-dot** overflow menu in the bottom-right corner of the user’s preview card.
 
 <!-- Insert screenshot showing overflow -->
-<img width="300" height="auto" alt="Overflow" src="IMAGE_URL_HERE" />
+<img width="300" height="auto" alt="Map4" src="https://github.com/user-attachments/assets/416bd474-2fa7-4c0d-afae-2ab4d2f3f25f" />
+
 
 ---
 
@@ -41,7 +44,9 @@
 > This immediately blocks the user and removes them from your Map view.
 
 <!-- Insert screenshot of the Report/Block option -->
-<img width="300" height="auto" alt="ReportBlock" src="IMAGE_URL_HERE" />
+<img width="300" height="auto" alt="Map5" src="https://github.com/user-attachments/assets/101d4fd9-6ebb-4c66-a8fb-0eaa8623d657" />
+<img width="300" height="auto" alt="Map6" src="https://github.com/user-attachments/assets/d71b405b-8b53-41e7-a496-232dc4ace19c" />
+
 
 ---
 
@@ -50,4 +55,5 @@
 > The user you blocked will appear in this list.
 
 <!-- Insert screenshot of Blocked Accounts -->
-<img width="300" height="auto" alt="BlockedAccounts" src="IMAGE_URL_HERE" />
+<img width="300" height="auto" alt="Map7" src="https://github.com/user-attachments/assets/ff1cb06f-1fe0-47e6-9249-152732dad62d" />
+
