@@ -1,6 +1,6 @@
 # Table of Contents
 
-**Authors: Geelani**
+**Authors: Geelani, Ahmer Shafiq**
 
 ## Home
 - [Home](https://github.com/bdutt001/f25-Iron/wiki)
