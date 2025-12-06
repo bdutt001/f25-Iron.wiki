@@ -48,7 +48,7 @@
 ---
 
 ### Step 5: Confirm the user is removed
-> The blocked user will no longer appear in your Messages tab, and their chat history will disappear.
+> The blocked user will no longer appear in your Messages tab, and your chat history with them will disappear.
 
 <!-- Insert screenshot of Messages tab with removed user -->
 <img width="300" height="auto" alt="message6" src="https://github.com/user-attachments/assets/b5e829c1-f1cf-4bd0-ad7c-7f3aa1b7f091" />
