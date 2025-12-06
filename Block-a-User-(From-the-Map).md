@@ -5,7 +5,7 @@
 [1. Navigate to the Map tab](#step-1-navigate-to-the-map-tab)  
 [2. Select a user on the map](#step-2-select-a-user-on-the-map)  
 [3. Open the overflow menu](#step-3-open-the-overflow-menu)  
-[4. Tap “Block User”](#step-4-tap-report--block-user)  
+[4. Tap “Block User”](#step-4-tap-block-user)  
 [5. View blocked accounts in your Profile tab](#step-5-view-blocked-accounts-in-your-profile-tab)
 
 ---
