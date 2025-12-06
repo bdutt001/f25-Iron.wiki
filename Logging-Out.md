@@ -1,6 +1,6 @@
 Authors: Ahmer Shafiq
 
-[text](url)Steps
+(url)Steps
 
 1. Navigate to the Profile tab
 Tap the  Profile icon in the bottom navigation bar to open your profile settings.
