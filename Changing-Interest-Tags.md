@@ -1,6 +1,6 @@
 **Authors: Nicholas Brewster**
 
-#Edit Interest Tags
+# Edit Interest Tags
 
 ### 1. Navigate to your profile page.
 
