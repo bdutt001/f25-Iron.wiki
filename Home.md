@@ -29,6 +29,7 @@ Welcome to the Team Iron wiki! This wiki serves as the official documentation fo
   - [Changing Interest Tags](https://github.com/bdutt001/f25-Iron/wiki/Changing-Interest-Tags)
   - [Messaging Another User](https://github.com/bdutt001/f25-Iron/wiki/Messaging-Another-User)
   - [Reporting Another User](https://github.com/bdutt001/f25-Iron/wiki/Reporting-Another-User)
+  - [Report a User (From the Messages Tab)](https://github.com/bdutt001/f25-Iron/wiki/Reporting-a-User-From-the-Messages-Tab)
   - [Report a User (From Nearby Page)](https://github.com/bdutt001/f25-Iron/wiki/Report-A-User-(From-the-Nearby-Page))
   - [Report a User (From the Map)](https://github.com/bdutt001/f25-Iron/wiki/Reporting-Another-User-(From-the-Map))
   - [Block a User (From the Nearby Page)](https://github.com/bdutt001/f25-Iron/wiki/Block-a-User-(From-the-Nearby-Page))
