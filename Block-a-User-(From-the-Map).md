@@ -14,7 +14,8 @@
 > Tap the **Map** icon in the bottom navigation bar to view nearby users.
 
 <!-- Insert your Map screenshot here -->
-<img width="300" height="auto" alt="Map1" src="IMAGE_URL_HERE" />
+<img width="300" height="auto" alt="Map1" src="https://github.com/user-attachments/assets/365f806f-e6a5-4632-a124-5b0ab7e2eed7" />
+
 
 ---
 
