@@ -42,7 +42,8 @@
 > You will be immediately navigated back to the Messages tab.
 
 <!-- Insert screenshot of Block User option -->
-<img width="300" height="auto" alt="BlockUserOption" src="IMAGE_URL_HERE" />
+<img width="300" height="auto" alt="message5" src="https://github.com/user-attachments/assets/1acf4cea-2db2-464c-b040-69352aef9f55" />
+
 
 ---
 
@@ -51,4 +52,5 @@
 > and their chat history will be deleted.
 
 <!-- Insert screenshot of Messages tab with removed user -->
-<img width="300" height="auto" alt="MessagesAfterBlock" src="IMAGE_URL_HERE" />
+<img width="300" height="auto" alt="message6" src="https://github.com/user-attachments/assets/b5e829c1-f1cf-4bd0-ad7c-7f3aa1b7f091" />
+
