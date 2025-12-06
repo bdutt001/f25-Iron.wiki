@@ -24,6 +24,7 @@
 
 <!-- Insert screenshot of chat history -->
 <img width="300" height="auto" alt="message2" src="https://github.com/user-attachments/assets/6f86f3a3-4f7a-41b6-9e12-e1fd9104b68e" />
+<img width="300" height="auto" alt="message3" src="https://github.com/user-attachments/assets/e6c919d8-e669-49c7-9cd7-c8974d2e8baf" />
 
 
 ---
@@ -32,7 +33,7 @@
 > In the top-right corner of the chat screen, tap the **three-dot overflow menu**.
 
 <!-- Insert screenshot showing overflow menu -->
-<img width="300" height="auto" alt="OverflowMessages" src="IMAGE_URL_HERE" />
+<img width="300" height="auto" alt="message4" src="https://github.com/user-attachments/assets/19ef7fa0-116d-4765-a401-71dda6bc150c" />
 
 ---
 
