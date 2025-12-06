@@ -13,7 +13,7 @@
 > A red Logout button appears at the bottom of the Profile screen.
 <img width="300" height="auto" alt="Profile2" src="https://github.com/user-attachments/assets/c1f923c2-db1d-4d0a-bfe4-40e39191d228" />
 
-> Tapping this button will immediately log you out of your account.
+> Tapping this button will immediately log you out of your account and take you to the Login screen.
 <img width="300" height="auto" alt="Screenshot_1764991013" src="https://github.com/user-attachments/assets/aac21957-77df-42c1-8aba-40788f646f8c" />
 
 
