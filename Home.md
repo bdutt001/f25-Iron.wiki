@@ -1,4 +1,4 @@
-**Authors:** Ben Dutton, Geelani, Ahmer
+**Authors:** Ben Dutton, Geelani, Ahmer Shafiq
 
 Welcome to the Team Iron wiki! This wiki serves as the official documentation for MingleMap, a mobile application (prototype) designed to help users discover people nearby, spark conversations, and build meaningful real-world connections.
 
