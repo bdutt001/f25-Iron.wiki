@@ -13,6 +13,7 @@
 ## Tasks
 - [Creating an Account](https://github.com/bdutt001/f25-Iron/wiki/Creating-an-Account)
 - [Logging In](https://github.com/bdutt001/f25-Iron/wiki/Logging-In)
+- [Logging Out](https://github.com/bdutt001/f25-Iron/wiki/Logging-Out)
 - [Using the Map](https://github.com/bdutt001/f25-Iron/wiki/Using-the-Map)
 - [Editing Your Profile](https://github.com/bdutt001/f25-Iron/wiki/Editing-Your-Profile)
 - [Changing Interest Tags](https://github.com/bdutt001/f25-Iron/wiki/Changing-Interest-Tags)
